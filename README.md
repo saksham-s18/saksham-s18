@@ -1,154 +1,87 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Saksham Singh, AI engineer and B.Tech CSE student. An animated map of skills and projects, where each search lights up its nearest matches.">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=220&section=header&text=Saksham%20Singh&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20Agentic%20AI&descAlignY=55&descSize=20" width="100%"/>
+## About me
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+Autonomous+AI+Agents+%F0%9F%A4%96;LLMs+%2B+RAG+%2B+Multi-Agent+Systems;Turning+Prompts+into+Production+Systems+%E2%9A%A1;Always+Shipping+%2C+Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+I'm a B.Tech CSE student who likes the engineering side of AI: getting a model to plan, call tools and show where its answers came from, then building the backend that keeps it running.
 
-<br/>
+The map above works like the search in my RAG projects. A query lands in the space, and the closest matches light up.
 
-<img src="https://komarev.com/ghpvc/?username=saksham-s18&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/saksham-s18?label=Followers&style=for-the-badge&color=22D3EE" alt="followers"/>
+I'm open to **AI internships, research, hackathons and open source**.
 
-</div>
+## Selected work
 
-<br/>
+<p align="center">
+  <a href="https://github.com/saksham-s18/autonomous-research-analyst"><img src="assets/research-analyst.svg" width="410" alt="Research Analyst: plans the questions, reads the web and flags sources that disagree. LangGraph, FastAPI, PostgreSQL."></a>
+  <a href="https://github.com/saksham-s18/ragforge"><img src="assets/ragforge.svg" width="410" alt="RAGForge: hybrid search, reranking and cited answers, with a backup model on standby. Qdrant, FastEmbed, Groq, OpenAI."></a>
+  <a href="https://github.com/saksham-s18/BriefReady"><img src="assets/briefready.svg" width="410" alt="BriefReady: turns a client brief into a scope where every item cites its evidence. FastAPI, React, TypeScript, Gemini."></a>
+  <a href="https://github.com/saksham-s18/fleetPulse"><img src="assets/fleetpulse.svg" width="410" alt="FleetPulse: live GPS tracking with geofences, arrival estimates and alerts. Kafka, Redis, PostgreSQL, FastAPI."></a>
+</p>
 
-## 🧬 About Me
-
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name = "Saksham Singh"
-        self.role = "AI Engineer | B.Tech CSE Student"
-        self.focus = ["LLMs", "RAG", "Agentic AI", "MLOps"]
-        self.currently_building = "autonomous agents that reason, plan & use tools"
-        self.open_to = ["AI Internships", "Research", "Hackathons", "Open Source"]
-
-    def say_hi(self):
-        print("Let's build something intelligent together 🚀")
-
-me = AIEngineer()
-me.say_hi()
-```
-
-- 🤖 Designing **LLM-powered applications, RAG pipelines & multi-agent systems**
-- 🧠 Deep focus on **Model Context Protocol (MCP), Agent Orchestration & Tool Calling**
-- ⚙️ Deploying AI/ML systems to **production**, not just notebooks
-- 🌱 Currently exploring **DSPy, LangGraph, Agentic RAG & Fine-tuning**
-- 💬 Ask me about **GenAI, LangChain, FastAPI, Vector DBs & DSA**
-- ⚡ Fun fact: I'd rather debug an agent's reasoning loop than watch Netflix
-
-<br/>
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
+## Tech stack
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,bash&theme=dark" />
+<p>
+  <img src="assets/tech/python.svg" height="40" alt="Python">
+  <img src="assets/tech/cpp.svg" height="40" alt="C++">
+  <img src="assets/tech/c.svg" height="40" alt="C">
+  <img src="assets/tech/typescript.svg" height="40" alt="TypeScript">
+  <img src="assets/tech/bash.svg" height="40" alt="Bash">
+</p>
 
-**Generative & Agentic AI**
+**AI and agents**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=graphql&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=anthropic&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF6B6B?style=for-the-badge&logo=data:image/svg+xml;base64,&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![DSPy](https://img.shields.io/badge/DSPy-4B8BBE?style=for-the-badge)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
+<p>
+  <img src="assets/tech/langgraph.svg" height="40" alt="LangGraph">
+  <img src="assets/tech/langchain.svg" height="40" alt="LangChain">
+  <img src="assets/tech/openai.svg" height="40" alt="OpenAI">
+  <img src="assets/tech/gemini.svg" height="40" alt="Gemini">
+  <img src="assets/tech/hugging-face.svg" height="40" alt="Hugging Face">
+  <img src="assets/tech/mcp.svg" height="40" alt="MCP">
+  <img src="assets/tech/ollama.svg" height="40" alt="Ollama">
+</p>
 
-**Machine Learning & Deep Learning**
+**Machine learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Transformers](https://img.shields.io/badge/🤗%20Transformers-FFD21E?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+<p>
+  <img src="assets/tech/pytorch.svg" height="40" alt="PyTorch">
+  <img src="assets/tech/tensorflow.svg" height="40" alt="TensorFlow">
+  <img src="assets/tech/scikit-learn.svg" height="40" alt="scikit-learn">
+  <img src="assets/tech/numpy.svg" height="40" alt="NumPy">
+  <img src="assets/tech/pandas.svg" height="40" alt="Pandas">
+  <img src="assets/tech/mlflow.svg" height="40" alt="MLflow">
+</p>
 
-**RAG & Vector Infrastructure**
+**Data and retrieval**
 
-![FAISS](https://img.shields.io/badge/FAISS-4267B2?style=for-the-badge)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
-![Weaviate](https://img.shields.io/badge/Weaviate-14B4E5?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+<p>
+  <img src="assets/tech/postgresql.svg" height="40" alt="PostgreSQL">
+  <img src="assets/tech/redis.svg" height="40" alt="Redis">
+  <img src="assets/tech/kafka.svg" height="40" alt="Kafka">
+  <img src="assets/tech/mongodb.svg" height="40" alt="MongoDB">
+  <img src="assets/tech/neo4j.svg" height="40" alt="Neo4j">
+  <img src="assets/tech/qdrant.svg" height="40" alt="Qdrant">
+</p>
 
-**Backend & APIs**
+**Backend and deployment**
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,vue&theme=dark" />
+<p>
+  <img src="assets/tech/fastapi.svg" height="40" alt="FastAPI">
+  <img src="assets/tech/flask.svg" height="40" alt="Flask">
+  <img src="assets/tech/react.svg" height="40" alt="React">
+  <img src="assets/tech/docker.svg" height="40" alt="Docker">
+  <img src="assets/tech/kubernetes.svg" height="40" alt="Kubernetes">
+  <img src="assets/tech/aws.svg" height="40" alt="AWS">
+  <img src="assets/tech/github-actions.svg" height="40" alt="GitHub Actions">
+</p>
 
-![Uvicorn](https://img.shields.io/badge/Uvicorn-2A308B?style=for-the-badge)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge)
+## Connect
 
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,neo4j&theme=dark" />
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Cloud, DevOps & Deployment**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,vercel,githubactions&theme=dark" />
-
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode,jupyter,selenium&theme=dark" />
-
-</div>
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saksham-s18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=saksham-s18&theme=tokyonight&hide_border=true&background=0D1117" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham-s18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saksham-s18&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="90%"/>
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/saksham-s18/saksham-s18/gh-pages/github-contribution-grid-snake.svg" width="90%"/>
-</div>
-
-<br/>
-
-## 🌐 Let's Connect & Build
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saksham-singh18)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/saksham_1807)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakshamsingh1876@gmail.com)
-
-</div>
-
-<div align="center">
-
-*"The best AI engineers don't just call APIs — they build systems that reason."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:6366F1&height=100&section=footer" width="100%"/>
-
-</div>
+<p>
+  <a href="https://www.linkedin.com/in/saksham-singh18"><img src="assets/linkedin.svg" height="48" alt="LinkedIn"></a>
+  <a href="https://x.com/saksham_1807"><img src="assets/x.svg" height="48" alt="X: @saksham_1807"></a>
+  <a href="mailto:sakshamsingh1876@gmail.com"><img src="assets/email.svg" height="48" alt="Email"></a>
+</p>
